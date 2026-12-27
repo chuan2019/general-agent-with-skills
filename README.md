@@ -1,6 +1,7 @@
 # General agent with skills
 
-The code for the article in [`blog-post.md`](blog-post.md): one small review agent on Amazon Bedrock, and three
+The code for the article
+[Build Skills, Not Specialized Agents](https://chuan2019.github.io/posts/build-skills-not-specialized-agents/): one small review agent on Amazon Bedrock, and three
 skills that teach it what to review. All sample data is fictional.
 
 ```bash

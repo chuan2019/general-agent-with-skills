@@ -1,0 +1,3 @@
+- 101: cache search results for 60 seconds
+- 102 (breaking): remove the `/v1/export` endpoint
+- 103: fix a crash when a file name is empty

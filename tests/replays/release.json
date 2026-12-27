@@ -1,0 +1,9 @@
+[
+ [["load_skill", {"skill": "review-release-notes"}], ["list_files", {}]],
+ [["read_file", {"path": "notes.md"}], ["read_file", {"path": "changes.md"}]],
+ [["submit_report", {"findings": [
+  {"item": "Search sentence", "verdict": "change", "skill": "review-release-notes", "file": "notes.md", "quote": "Search is now instant.", "reason": "Change 101 caches results for 60 seconds; a first search is no faster.", "proposal": "Repeated searches are faster: results are cached for 60 seconds."},
+  {"item": "Crash sentence", "verdict": "ok", "skill": "review-release-notes", "file": "notes.md", "quote": "Fixed a crash on empty file names.", "reason": "Matches change 103."},
+  {"item": "Change 102", "verdict": "change", "skill": "review-release-notes", "file": "changes.md", "quote": "remove the `/v1/export` endpoint", "reason": "A breaking change that the notes do not mention.", "proposal": "Add: Breaking: the `/v1/export` endpoint has been removed."}
+ ]}]]
+]
